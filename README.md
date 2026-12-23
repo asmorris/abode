@@ -164,4 +164,4 @@ code is organised, the file format and how releases are made.
 
 
 ## Like what you see?
-You can [buy me a coffee](buymeacoffee.com/asmorris) if you feel so inclined.
+You can [buy me a coffee](https://buymeacoffee.com/asmorris) if you feel so inclined.
