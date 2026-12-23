@@ -10,6 +10,13 @@ can export a copy for the new owner, without your private notes.
 
 It runs on Mac, Windows and Linux.
 
+![A tour of the sample house in Abode: the 3D view turning, the floor plan, a furnace's details, reminders and pets](docs/images/tour.gif)
+
+| | |
+|---|---|
+| ![The floor plan with the furnace selected and its make, model and warranty on the right](docs/images/item.png)<br>**Every item's details**, right on the plan | ![The yard plan, with trees, fences, a vegetable garden, a shed and a carport](docs/images/outside.png)<br>**The yard**: gardens, trees, sheds and fences |
+| ![The Reminders page, listing overdue and upcoming jobs](docs/images/reminders.png)<br>**Reminders** for what's overdue or coming up | ![A dog's page, with vaccines, medications and vet appointments](docs/images/pets.png)<br>**Pets**: vaccines, medications and vet visits |
+
 ## Installing
 
 Download the installer for your computer from the
